@@ -1,0 +1,364 @@
+{
+  "description": "Sends Claude Code session events to VibeBar on an UltraBar X and takes its answers to permission requests.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "curl",
+            "args": [
+              "-s",
+              "--connect-timeout",
+              "2",
+              "-m",
+              "5",
+              "-X",
+              "POST",
+              "-H",
+              "Content-Type: application/json",
+              "-H",
+              "Authorization: Bearer ${user_config.token}",
+              "-H",
+              "X-VibeBar-Computer: ${user_config.computer}",
+              "--data-binary",
+              "@-",
+              "http://${user_config.host}:7480/hook"
+            ],
+            "timeout": 10,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "curl",
+            "args": [
+              "-s",
+              "--connect-timeout",
+              "2",
+              "-m",
+              "5",
+              "-X",
+              "POST",
+              "-H",
+              "Content-Type: application/json",
+              "-H",
+              "Authorization: Bearer ${user_config.token}",
+              "-H",
+              "X-VibeBar-Computer: ${user_config.computer}",
+              "--data-binary",
+              "@-",
+              "http://${user_config.host}:7480/hook"
+            ],
+            "timeout": 10,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "curl",
+            "args": [
+              "-s",
+              "--connect-timeout",
+              "2",
+              "-m",
+              "5",
+              "-X",
+              "POST",
+              "-H",
+              "Content-Type: application/json",
+              "-H",
+              "Authorization: Bearer ${user_config.token}",
+              "-H",
+              "X-VibeBar-Computer: ${user_config.computer}",
+              "--data-binary",
+              "@-",
+              "http://${user_config.host}:7480/hook"
+            ],
+            "timeout": 10,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "curl",
+            "args": [
+              "-s",
+              "--connect-timeout",
+              "2",
+              "-m",
+              "5",
+              "-X",
+              "POST",
+              "-H",
+              "Content-Type: application/json",
+              "-H",
+              "Authorization: Bearer ${user_config.token}",
+              "-H",
+              "X-VibeBar-Computer: ${user_config.computer}",
+              "--data-binary",
+              "@-",
+              "http://${user_config.host}:7480/hook"
+            ],
+            "timeout": 10,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "curl",
+            "args": [
+              "-s",
+              "--connect-timeout",
+              "2",
+              "-m",
+              "5",
+              "-X",
+              "POST",
+              "-H",
+              "Content-Type: application/json",
+              "-H",
+              "Authorization: Bearer ${user_config.token}",
+              "-H",
+              "X-VibeBar-Computer: ${user_config.computer}",
+              "--data-binary",
+              "@-",
+              "http://${user_config.host}:7480/hook"
+            ],
+            "timeout": 10,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "PermissionDenied": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "curl",
+            "args": [
+              "-s",
+              "--connect-timeout",
+              "2",
+              "-m",
+              "5",
+              "-X",
+              "POST",
+              "-H",
+              "Content-Type: application/json",
+              "-H",
+              "Authorization: Bearer ${user_config.token}",
+              "-H",
+              "X-VibeBar-Computer: ${user_config.computer}",
+              "--data-binary",
+              "@-",
+              "http://${user_config.host}:7480/hook"
+            ],
+            "timeout": 10,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "curl",
+            "args": [
+              "-s",
+              "--connect-timeout",
+              "2",
+              "-m",
+              "5",
+              "-X",
+              "POST",
+              "-H",
+              "Content-Type: application/json",
+              "-H",
+              "Authorization: Bearer ${user_config.token}",
+              "-H",
+              "X-VibeBar-Computer: ${user_config.computer}",
+              "--data-binary",
+              "@-",
+              "http://${user_config.host}:7480/hook"
+            ],
+            "timeout": 10,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "curl",
+            "args": [
+              "-s",
+              "--connect-timeout",
+              "2",
+              "-m",
+              "5",
+              "-X",
+              "POST",
+              "-H",
+              "Content-Type: application/json",
+              "-H",
+              "Authorization: Bearer ${user_config.token}",
+              "-H",
+              "X-VibeBar-Computer: ${user_config.computer}",
+              "--data-binary",
+              "@-",
+              "http://${user_config.host}:7480/hook"
+            ],
+            "timeout": 10,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "curl",
+            "args": [
+              "-s",
+              "--connect-timeout",
+              "2",
+              "-m",
+              "5",
+              "-X",
+              "POST",
+              "-H",
+              "Content-Type: application/json",
+              "-H",
+              "Authorization: Bearer ${user_config.token}",
+              "-H",
+              "X-VibeBar-Computer: ${user_config.computer}",
+              "--data-binary",
+              "@-",
+              "http://${user_config.host}:7480/hook"
+            ],
+            "timeout": 10,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "curl",
+            "args": [
+              "-s",
+              "--connect-timeout",
+              "2",
+              "-m",
+              "320",
+              "-X",
+              "POST",
+              "-H",
+              "Content-Type: application/json",
+              "-H",
+              "Authorization: Bearer ${user_config.token}",
+              "-H",
+              "X-VibeBar-Computer: ${user_config.computer}",
+              "--data-binary",
+              "@-",
+              "http://${user_config.host}:7480/hook"
+            ],
+            "timeout": 330
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "curl",
+            "args": [
+              "-s",
+              "--connect-timeout",
+              "2",
+              "-m",
+              "5",
+              "-X",
+              "POST",
+              "-H",
+              "Content-Type: application/json",
+              "-H",
+              "Authorization: Bearer ${user_config.token}",
+              "-H",
+              "X-VibeBar-Computer: ${user_config.computer}",
+              "--data-binary",
+              "@-",
+              "http://${user_config.host}:7480/hook"
+            ],
+            "timeout": 10,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "curl",
+            "args": [
+              "-s",
+              "--connect-timeout",
+              "2",
+              "-m",
+              "5",
+              "-X",
+              "POST",
+              "-H",
+              "Content-Type: application/json",
+              "-H",
+              "Authorization: Bearer ${user_config.token}",
+              "-H",
+              "X-VibeBar-Computer: ${user_config.computer}",
+              "--data-binary",
+              "@-",
+              "http://${user_config.host}:7480/hook"
+            ],
+            "timeout": 10,
+            "async": true
+          }
+        ]
+      }
+    ]
+  }
+}

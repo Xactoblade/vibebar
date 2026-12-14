@@ -1,0 +1,31 @@
+{
+  "name": "vibebar",
+  "version": "0.3.2",
+  "description": "Shows your Claude Code sessions on the VibeBar app for the UltraBar X and lets you answer permission requests from the bar.",
+  "author": {
+    "name": "Brian Adducci"
+  },
+  "homepage": "https://github.com/Xactoblade/vibebar",
+  "license": "MIT",
+  "userConfig": {
+    "host": {
+      "type": "string",
+      "title": "Bar address",
+      "description": "The address on VibeBar's setup screen, e.g. 192.168.4.22",
+      "required": true
+    },
+    "token": {
+      "type": "string",
+      "title": "Token",
+      "description": "The token on VibeBar's setup screen, e.g. ABCD-2345",
+      "required": true,
+      "sensitive": true
+    },
+    "computer": {
+      "type": "string",
+      "title": "Computer name",
+      "description": "Shown on each session's card so you can tell computers apart, e.g. Laptop or Studio",
+      "required": true
+    }
+  }
+}

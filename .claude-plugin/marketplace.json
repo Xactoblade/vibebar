@@ -1,0 +1,14 @@
+{
+  "name": "vibebar",
+  "owner": {
+    "name": "Brian Adducci"
+  },
+  "description": "VibeBar: your Claude Code sessions and permission requests on the UltraBar X touch strip.",
+  "plugins": [
+    {
+      "name": "vibebar",
+      "source": "./",
+      "description": "Claude Code sessions and permission requests on the UltraBar X (VibeBar app)."
+    }
+  ]
+}
