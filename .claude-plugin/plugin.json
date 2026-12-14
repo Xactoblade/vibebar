@@ -1,6 +1,6 @@
 {
   "name": "vibebar",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "description": "Shows your Claude Code sessions on the VibeBar app for the UltraBar X and lets you answer permission requests from the bar.",
   "author": {
     "name": "Brian Adducci"
@@ -17,7 +17,7 @@
     "token": {
       "type": "string",
       "title": "Token",
-      "description": "The token on VibeBar's setup screen, e.g. ABCD-2345",
+      "description": "The token on VibeBar's Connect screen, e.g. ABCD-2345",
       "required": true
     },
     "computer": {
