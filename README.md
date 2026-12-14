@@ -8,7 +8,8 @@ It works on macOS, Windows and Linux: the hooks only need `curl`, which ships wi
 
 ## Setup
 
-1. Open VibeBar on the bar. Its **Connect** screen (Settings → Connect a computer) shows the bar's address and a token.
+1. Open VibeBar on the bar. Its **Connect** screen (Settings → Connect a computer) shows the bar's address,
+   `vibebar.local`, and a token.
 2. In Claude Code, run:
 
    ```
@@ -22,10 +23,10 @@ It works on macOS, Windows and Linux: the hooks only need `curl`, which ships wi
 
 Repeat on each computer you want on the bar; they share the same address and token.
 
-**Keep the bar's address from changing.** Your router may give the bar a new address after a power cut or a router
-restart, and sessions then stop appearing until you enter the new one. In your router's app, reserve the bar's
-current address (often called a "DHCP reservation", "reserved IP" or "fixed address"; look for the UltraBar in the
-list of connected devices).
+**Use the name, `vibebar.local`.** The bar answers to it on your network, so it keeps working when your router gives
+the bar a new number (after a power cut, or when you take the bar to another network). If your computer can't look
+up `.local` names, enter the number shown under the name instead, and reserve it in your router's app so it doesn't
+change (often called a "DHCP reservation", "reserved IP" or "fixed address").
 
 ## What you can do from the bar
 
@@ -42,9 +43,9 @@ Everything stays on your own network. The hooks send each session's events strai
 
 ## Troubleshooting
 
-- Sessions stopped appearing? Compare the address on VibeBar's Connect screen with the one you entered; if the bar
-  got a new one, run `/plugin configure vibebar@vibebar` and enter it (then reserve it in your router).
-- Check the bar is reachable: open `http://<bar address>:7480/ping` in a browser. It answers `{"app":"vibebar",...}`.
+- Sessions stopped appearing? If you entered a number, the bar may have a new one: enter `vibebar.local` (or the
+  new number) with `/plugin configure vibebar@vibebar`.
+- Check the bar is reachable: open `http://vibebar.local:7480/ping` in a browser. It answers `{"app":"vibebar",...}`.
 - If the bar is not reachable, Claude Code is not slowed down: the hooks give up after 2 seconds and the terminal
   asks as usual.
 - Changed the token on the bar (or its address)? In Claude Code run `/plugin configure vibebar@vibebar`, enter the

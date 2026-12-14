@@ -1,6 +1,6 @@
 {
   "name": "vibebar",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "description": "Shows your Claude Code sessions on the VibeBar app for the UltraBar X and lets you answer permission requests from the bar.",
   "author": {
     "name": "Brian Adducci"
@@ -11,7 +11,7 @@
     "host": {
       "type": "string",
       "title": "Bar address",
-      "description": "The address on VibeBar's setup screen, e.g. 192.168.4.22",
+      "description": "The address on VibeBar's Connect screen: vibebar.local (or the number shown under it)",
       "required": true
     },
     "token": {
