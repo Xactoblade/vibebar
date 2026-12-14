@@ -22,6 +22,11 @@ It works on macOS, Windows and Linux: the hooks only need `curl`, which ships wi
 
 Repeat on each computer you want on the bar; they share the same address and token.
 
+**Keep the bar's address from changing.** Your router may give the bar a new address after a power cut or a router
+restart, and sessions then stop appearing until you enter the new one. In your router's app, reserve the bar's
+current address (often called a "DHCP reservation", "reserved IP" or "fixed address"; look for the UltraBar in the
+list of connected devices).
+
 ## What you can do from the bar
 
 - See every session at a glance: working, needs you, your turn, done.
@@ -37,6 +42,8 @@ Everything stays on your own network. The hooks send each session's events strai
 
 ## Troubleshooting
 
+- Sessions stopped appearing? Compare the address on VibeBar's Connect screen with the one you entered; if the bar
+  got a new one, run `/plugin configure vibebar@vibebar` and enter it (then reserve it in your router).
 - Check the bar is reachable: open `http://<bar address>:7480/ping` in a browser. It answers `{"app":"vibebar",...}`.
 - If the bar is not reachable, Claude Code is not slowed down: the hooks give up after 2 seconds and the terminal
   asks as usual.
