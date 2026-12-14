@@ -16,7 +16,7 @@ It works on macOS, Windows and Linux: the hooks only need `curl`, which ships wi
    /plugin install vibebar@vibebar
    ```
 
-3. When asked, enter the bar's **address**, the **token**, and a **computer name** (shown on each session's card, so
+3. When asked (or with `/plugin configure vibebar@vibebar`), enter the bar's **address**, the **token**, and a **computer name** (shown on each session's card, so
    you can tell computers apart, e.g. "Laptop" or "Studio").
 4. Start a new Claude Code session. Its card appears on the bar.
 
@@ -40,9 +40,8 @@ Everything stays on your own network. The hooks send each session's events strai
 - Check the bar is reachable: open `http://<bar address>:7480/ping` in a browser. It answers `{"app":"vibebar",...}`.
 - If the bar is not reachable, Claude Code is not slowed down: the hooks give up after 2 seconds and the terminal
   asks as usual.
-- Changed the token on the bar (or its address)? Save the new one from a terminal:
-  `echo '{"token":"ABCD-2345"}' | claude plugin configure vibebar@vibebar --values-stdin`
-  (settings you leave out keep their values), then start a new session.
+- Changed the token on the bar (or its address)? In Claude Code run `/plugin configure vibebar@vibebar`, enter the
+  new one, then start a new session.
 - Turn it off for a while: `/plugin disable vibebar@vibebar`.
 
 ## License
