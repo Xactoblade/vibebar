@@ -46,6 +46,9 @@ Everything stays on your own network. The hooks send each session's events strai
 - Sessions stopped appearing? If you entered a number, the bar may have a new one: enter `vibebar.local` (or the
   new number) with `/plugin configure vibebar@vibebar`.
 - Check the bar is reachable: open `http://vibebar.local:7480/ping` in a browser. It answers `{"app":"vibebar",...}`.
+- The browser reaches the bar but Claude Code does not? On a Mac, a Claude Code started inside tmux, screen or an
+  SSH session can be blocked from the local network by macOS (Local Network privacy), and macOS shows no prompt for
+  it. Run Claude Code from a normal Terminal window or the Claude app, and allow local network access if macOS asks.
 - If the bar is not reachable, Claude Code is not slowed down: the hooks give up after 2 seconds and the terminal
   asks as usual.
 - Changed the token on the bar (or its address)? In Claude Code run `/plugin configure vibebar@vibebar`, enter the
