@@ -49,8 +49,9 @@ Everything stays on your own network. The hooks send each session's events strai
 - The browser reaches the bar but Claude Code does not? On a Mac, a Claude Code started inside tmux, screen or an
   SSH session can be blocked from the local network by macOS (Local Network privacy), and macOS shows no prompt for
   it. Run Claude Code from a normal Terminal window or the Claude app, and allow local network access if macOS asks.
-- If the bar is not reachable, Claude Code is not slowed down: the hooks give up after 2 seconds and the terminal
-  asks as usual.
+- If the bar is not reachable (off, asleep or on another network), the plugin stays quiet: no "hook failed" lines,
+  no slowdown, and the terminal asks for permissions as usual. After a failed try it leaves the bar alone for a
+  minute, then tries again by itself.
 - Changed the token on the bar (or its address)? In Claude Code run `/plugin configure vibebar@vibebar`, enter the
   new one, then start a new session.
 - Turn it off for a while: `/plugin disable vibebar@vibebar`.

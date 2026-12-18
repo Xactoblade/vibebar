@@ -6,24 +6,13 @@
         "hooks": [
           {
             "type": "command",
-            "command": "curl",
+            "command": "sh",
             "args": [
-              "-s",
-              "--connect-timeout",
-              "2",
-              "-m",
-              "5",
-              "-X",
-              "POST",
-              "-H",
-              "Content-Type: application/json",
-              "-H",
-              "Authorization: Bearer ${user_config.token}",
-              "-H",
-              "X-VibeBar-Computer: ${user_config.computer}",
-              "--data-binary",
-              "@-",
-              "http://${user_config.host}:7480/hook"
+              "${CLAUDE_PLUGIN_ROOT}/hooks/send.sh",
+              "${user_config.host}",
+              "${user_config.token}",
+              "${user_config.computer}",
+              "5"
             ],
             "timeout": 10,
             "async": true
@@ -36,24 +25,13 @@
         "hooks": [
           {
             "type": "command",
-            "command": "curl",
+            "command": "sh",
             "args": [
-              "-s",
-              "--connect-timeout",
-              "2",
-              "-m",
-              "5",
-              "-X",
-              "POST",
-              "-H",
-              "Content-Type: application/json",
-              "-H",
-              "Authorization: Bearer ${user_config.token}",
-              "-H",
-              "X-VibeBar-Computer: ${user_config.computer}",
-              "--data-binary",
-              "@-",
-              "http://${user_config.host}:7480/hook"
+              "${CLAUDE_PLUGIN_ROOT}/hooks/send.sh",
+              "${user_config.host}",
+              "${user_config.token}",
+              "${user_config.computer}",
+              "5"
             ],
             "timeout": 10,
             "async": true
@@ -66,24 +44,13 @@
         "hooks": [
           {
             "type": "command",
-            "command": "curl",
+            "command": "sh",
             "args": [
-              "-s",
-              "--connect-timeout",
-              "2",
-              "-m",
-              "5",
-              "-X",
-              "POST",
-              "-H",
-              "Content-Type: application/json",
-              "-H",
-              "Authorization: Bearer ${user_config.token}",
-              "-H",
-              "X-VibeBar-Computer: ${user_config.computer}",
-              "--data-binary",
-              "@-",
-              "http://${user_config.host}:7480/hook"
+              "${CLAUDE_PLUGIN_ROOT}/hooks/send.sh",
+              "${user_config.host}",
+              "${user_config.token}",
+              "${user_config.computer}",
+              "5"
             ],
             "timeout": 10,
             "async": true
@@ -96,24 +63,13 @@
         "hooks": [
           {
             "type": "command",
-            "command": "curl",
+            "command": "sh",
             "args": [
-              "-s",
-              "--connect-timeout",
-              "2",
-              "-m",
-              "5",
-              "-X",
-              "POST",
-              "-H",
-              "Content-Type: application/json",
-              "-H",
-              "Authorization: Bearer ${user_config.token}",
-              "-H",
-              "X-VibeBar-Computer: ${user_config.computer}",
-              "--data-binary",
-              "@-",
-              "http://${user_config.host}:7480/hook"
+              "${CLAUDE_PLUGIN_ROOT}/hooks/send.sh",
+              "${user_config.host}",
+              "${user_config.token}",
+              "${user_config.computer}",
+              "5"
             ],
             "timeout": 10,
             "async": true
@@ -126,24 +82,13 @@
         "hooks": [
           {
             "type": "command",
-            "command": "curl",
+            "command": "sh",
             "args": [
-              "-s",
-              "--connect-timeout",
-              "2",
-              "-m",
-              "5",
-              "-X",
-              "POST",
-              "-H",
-              "Content-Type: application/json",
-              "-H",
-              "Authorization: Bearer ${user_config.token}",
-              "-H",
-              "X-VibeBar-Computer: ${user_config.computer}",
-              "--data-binary",
-              "@-",
-              "http://${user_config.host}:7480/hook"
+              "${CLAUDE_PLUGIN_ROOT}/hooks/send.sh",
+              "${user_config.host}",
+              "${user_config.token}",
+              "${user_config.computer}",
+              "5"
             ],
             "timeout": 10,
             "async": true
@@ -156,24 +101,13 @@
         "hooks": [
           {
             "type": "command",
-            "command": "curl",
+            "command": "sh",
             "args": [
-              "-s",
-              "--connect-timeout",
-              "2",
-              "-m",
-              "5",
-              "-X",
-              "POST",
-              "-H",
-              "Content-Type: application/json",
-              "-H",
-              "Authorization: Bearer ${user_config.token}",
-              "-H",
-              "X-VibeBar-Computer: ${user_config.computer}",
-              "--data-binary",
-              "@-",
-              "http://${user_config.host}:7480/hook"
+              "${CLAUDE_PLUGIN_ROOT}/hooks/send.sh",
+              "${user_config.host}",
+              "${user_config.token}",
+              "${user_config.computer}",
+              "5"
             ],
             "timeout": 10,
             "async": true
@@ -186,24 +120,13 @@
         "hooks": [
           {
             "type": "command",
-            "command": "curl",
+            "command": "sh",
             "args": [
-              "-s",
-              "--connect-timeout",
-              "2",
-              "-m",
-              "5",
-              "-X",
-              "POST",
-              "-H",
-              "Content-Type: application/json",
-              "-H",
-              "Authorization: Bearer ${user_config.token}",
-              "-H",
-              "X-VibeBar-Computer: ${user_config.computer}",
-              "--data-binary",
-              "@-",
-              "http://${user_config.host}:7480/hook"
+              "${CLAUDE_PLUGIN_ROOT}/hooks/send.sh",
+              "${user_config.host}",
+              "${user_config.token}",
+              "${user_config.computer}",
+              "5"
             ],
             "timeout": 10,
             "async": true
@@ -216,24 +139,13 @@
         "hooks": [
           {
             "type": "command",
-            "command": "curl",
+            "command": "sh",
             "args": [
-              "-s",
-              "--connect-timeout",
-              "2",
-              "-m",
-              "5",
-              "-X",
-              "POST",
-              "-H",
-              "Content-Type: application/json",
-              "-H",
-              "Authorization: Bearer ${user_config.token}",
-              "-H",
-              "X-VibeBar-Computer: ${user_config.computer}",
-              "--data-binary",
-              "@-",
-              "http://${user_config.host}:7480/hook"
+              "${CLAUDE_PLUGIN_ROOT}/hooks/send.sh",
+              "${user_config.host}",
+              "${user_config.token}",
+              "${user_config.computer}",
+              "5"
             ],
             "timeout": 10,
             "async": true
@@ -246,24 +158,13 @@
         "hooks": [
           {
             "type": "command",
-            "command": "curl",
+            "command": "sh",
             "args": [
-              "-s",
-              "--connect-timeout",
-              "2",
-              "-m",
-              "5",
-              "-X",
-              "POST",
-              "-H",
-              "Content-Type: application/json",
-              "-H",
-              "Authorization: Bearer ${user_config.token}",
-              "-H",
-              "X-VibeBar-Computer: ${user_config.computer}",
-              "--data-binary",
-              "@-",
-              "http://${user_config.host}:7480/hook"
+              "${CLAUDE_PLUGIN_ROOT}/hooks/send.sh",
+              "${user_config.host}",
+              "${user_config.token}",
+              "${user_config.computer}",
+              "5"
             ],
             "timeout": 10,
             "async": true
@@ -276,24 +177,13 @@
         "hooks": [
           {
             "type": "command",
-            "command": "curl",
+            "command": "sh",
             "args": [
-              "-s",
-              "--connect-timeout",
-              "2",
-              "-m",
-              "320",
-              "-X",
-              "POST",
-              "-H",
-              "Content-Type: application/json",
-              "-H",
-              "Authorization: Bearer ${user_config.token}",
-              "-H",
-              "X-VibeBar-Computer: ${user_config.computer}",
-              "--data-binary",
-              "@-",
-              "http://${user_config.host}:7480/hook"
+              "${CLAUDE_PLUGIN_ROOT}/hooks/send.sh",
+              "${user_config.host}",
+              "${user_config.token}",
+              "${user_config.computer}",
+              "320"
             ],
             "timeout": 330
           }
@@ -305,24 +195,13 @@
         "hooks": [
           {
             "type": "command",
-            "command": "curl",
+            "command": "sh",
             "args": [
-              "-s",
-              "--connect-timeout",
-              "2",
-              "-m",
-              "5",
-              "-X",
-              "POST",
-              "-H",
-              "Content-Type: application/json",
-              "-H",
-              "Authorization: Bearer ${user_config.token}",
-              "-H",
-              "X-VibeBar-Computer: ${user_config.computer}",
-              "--data-binary",
-              "@-",
-              "http://${user_config.host}:7480/hook"
+              "${CLAUDE_PLUGIN_ROOT}/hooks/send.sh",
+              "${user_config.host}",
+              "${user_config.token}",
+              "${user_config.computer}",
+              "5"
             ],
             "timeout": 10,
             "async": true
@@ -335,24 +214,13 @@
         "hooks": [
           {
             "type": "command",
-            "command": "curl",
+            "command": "sh",
             "args": [
-              "-s",
-              "--connect-timeout",
-              "2",
-              "-m",
-              "5",
-              "-X",
-              "POST",
-              "-H",
-              "Content-Type: application/json",
-              "-H",
-              "Authorization: Bearer ${user_config.token}",
-              "-H",
-              "X-VibeBar-Computer: ${user_config.computer}",
-              "--data-binary",
-              "@-",
-              "http://${user_config.host}:7480/hook"
+              "${CLAUDE_PLUGIN_ROOT}/hooks/send.sh",
+              "${user_config.host}",
+              "${user_config.token}",
+              "${user_config.computer}",
+              "5"
             ],
             "timeout": 10,
             "async": true
