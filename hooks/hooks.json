@@ -6,9 +6,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/send.sh\" 5",
-            "timeout": 10,
-            "async": true
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/send.sh\" 3",
+            "timeout": 8
           }
         ]
       }

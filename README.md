@@ -54,6 +54,8 @@ Everything stays on your own network. The hooks send each session's events strai
 - If the bar is not reachable (off, asleep or on another network), the plugin stays quiet: no "hook failed" lines,
   no slowdown, and the terminal asks for permissions as usual. After a failed try it leaves the bar alone for a
   minute, then tries again by itself.
+- A session starts with "VibeBar: the bar refused this computer's token"? The bar's token changed (or was typed
+  wrong): enter the one on VibeBar's Connect screen with `/plugin configure vibebar@vibebar`, then start a new session.
 - Changed the token on the bar (or its address)? In Claude Code run `/plugin configure vibebar@vibebar`, enter the
   new one, then start a new session.
 - Windows and nothing shows on the bar? Install Git for Windows (git-scm.com) and start a new session. If Git Bash
