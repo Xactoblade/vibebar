@@ -30,6 +30,31 @@ the bar a new number (after a power cut, or when you take the bar to another net
 up `.local` names, enter the number shown under the name instead, and reserve it in your router's app so it doesn't
 change (often called a "DHCP reservation", "reserved IP" or "fixed address").
 
+## Codex (beta)
+
+The same repository is also a Codex plugin, for Codex CLI and Codex in the ChatGPT desktop app (macOS and Linux).
+
+1. In a terminal:
+
+   ```
+   codex plugin marketplace add Xactoblade/vibebar
+   codex plugin add vibebar@vibebar
+   ```
+
+2. Codex has no settings form for plugins, so put the three settings in a file named `.vibebar` in your home folder:
+
+   ```
+   host=vibebar.local
+   token=ABCD-2345
+   computer=Laptop
+   ```
+
+   (the address and token from VibeBar's Connect screen; the computer name is shown on each session's card).
+3. Start Codex and open `/hooks` once to review and trust VibeBar's hooks: Codex runs no plugin hook until you do.
+
+With Codex you get the session cards and **Allow** / **Deny** for approval requests. Codex doesn't accept "Always"
+rules or "stop the turn" from a hook yet, so a hold-Deny is a plain Deny there.
+
 ## What you can do from the bar
 
 - See every session at a glance: working, needs you, your turn, done.

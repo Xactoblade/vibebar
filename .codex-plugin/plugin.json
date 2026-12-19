@@ -1,0 +1,19 @@
+{
+  "name": "vibebar",
+  "version": "0.4.0",
+  "description": "Shows your Codex sessions on the VibeBar app for the UltraBar X and lets you Allow or Deny approval requests from the bar.",
+  "author": {
+    "name": "Brian Adducci"
+  },
+  "homepage": "https://github.com/Xactoblade/vibebar",
+  "license": "MIT",
+  "hooks": "./hooks/codex-hooks.json",
+  "interface": {
+    "displayName": "VibeBar",
+    "shortDescription": "Codex sessions and approvals on the UltraBar X strip",
+    "developerName": "Xacto (Brian Adducci)",
+    "category": "Productivity",
+    "websiteURL": "https://adducci-apps.vercel.app/vibebar/",
+    "privacyPolicyURL": "https://adducci-apps.vercel.app/vibebar/privacy/"
+  }
+}
