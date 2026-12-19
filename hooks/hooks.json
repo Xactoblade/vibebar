@@ -6,14 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh",
-            "args": [
-              "${CLAUDE_PLUGIN_ROOT}/hooks/send.sh",
-              "${user_config.host}",
-              "${user_config.token}",
-              "${user_config.computer}",
-              "5"
-            ],
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/send.sh\" 5",
             "timeout": 10,
             "async": true
           }
@@ -25,14 +18,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh",
-            "args": [
-              "${CLAUDE_PLUGIN_ROOT}/hooks/send.sh",
-              "${user_config.host}",
-              "${user_config.token}",
-              "${user_config.computer}",
-              "5"
-            ],
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/send.sh\" 5",
             "timeout": 10,
             "async": true
           }
@@ -44,14 +30,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh",
-            "args": [
-              "${CLAUDE_PLUGIN_ROOT}/hooks/send.sh",
-              "${user_config.host}",
-              "${user_config.token}",
-              "${user_config.computer}",
-              "5"
-            ],
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/send.sh\" 5",
             "timeout": 10,
             "async": true
           }
@@ -63,14 +42,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh",
-            "args": [
-              "${CLAUDE_PLUGIN_ROOT}/hooks/send.sh",
-              "${user_config.host}",
-              "${user_config.token}",
-              "${user_config.computer}",
-              "5"
-            ],
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/send.sh\" 5",
             "timeout": 10,
             "async": true
           }
@@ -82,14 +54,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh",
-            "args": [
-              "${CLAUDE_PLUGIN_ROOT}/hooks/send.sh",
-              "${user_config.host}",
-              "${user_config.token}",
-              "${user_config.computer}",
-              "5"
-            ],
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/send.sh\" 5",
             "timeout": 10,
             "async": true
           }
@@ -101,14 +66,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh",
-            "args": [
-              "${CLAUDE_PLUGIN_ROOT}/hooks/send.sh",
-              "${user_config.host}",
-              "${user_config.token}",
-              "${user_config.computer}",
-              "5"
-            ],
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/send.sh\" 5",
             "timeout": 10,
             "async": true
           }
@@ -120,14 +78,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh",
-            "args": [
-              "${CLAUDE_PLUGIN_ROOT}/hooks/send.sh",
-              "${user_config.host}",
-              "${user_config.token}",
-              "${user_config.computer}",
-              "5"
-            ],
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/send.sh\" 5",
             "timeout": 10,
             "async": true
           }
@@ -139,14 +90,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh",
-            "args": [
-              "${CLAUDE_PLUGIN_ROOT}/hooks/send.sh",
-              "${user_config.host}",
-              "${user_config.token}",
-              "${user_config.computer}",
-              "5"
-            ],
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/send.sh\" 5",
             "timeout": 10,
             "async": true
           }
@@ -158,14 +102,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh",
-            "args": [
-              "${CLAUDE_PLUGIN_ROOT}/hooks/send.sh",
-              "${user_config.host}",
-              "${user_config.token}",
-              "${user_config.computer}",
-              "5"
-            ],
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/send.sh\" 5",
             "timeout": 10,
             "async": true
           }
@@ -177,14 +114,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh",
-            "args": [
-              "${CLAUDE_PLUGIN_ROOT}/hooks/send.sh",
-              "${user_config.host}",
-              "${user_config.token}",
-              "${user_config.computer}",
-              "320"
-            ],
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/send.sh\" 320",
             "timeout": 330
           }
         ]
@@ -195,14 +125,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh",
-            "args": [
-              "${CLAUDE_PLUGIN_ROOT}/hooks/send.sh",
-              "${user_config.host}",
-              "${user_config.token}",
-              "${user_config.computer}",
-              "5"
-            ],
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/send.sh\" 5",
             "timeout": 10,
             "async": true
           }
@@ -214,14 +137,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh",
-            "args": [
-              "${CLAUDE_PLUGIN_ROOT}/hooks/send.sh",
-              "${user_config.host}",
-              "${user_config.token}",
-              "${user_config.computer}",
-              "5"
-            ],
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/send.sh\" 5",
             "timeout": 10,
             "async": true
           }

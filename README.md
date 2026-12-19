@@ -4,7 +4,9 @@ Shows your Claude Code sessions on the **UltraBar X** touch strip and lets you a
 **Allow**, **Always**, or **Deny** a command, approve a plan, or pick an answer to Claude's question, without
 switching back to the terminal. This plugin is the computer side; the bar side is the **VibeBar** app on the UltraBar X.
 
-It works on macOS, Windows and Linux: the hooks only need `curl`, which ships with macOS and with Windows 10 and later.
+It works on macOS, Linux and Windows. On macOS and Linux it needs nothing extra. On Windows it needs **Git for
+Windows** (Git Bash), which Claude Code itself recommends there: the hooks are a small shell script that sends each
+event with `curl`. Without Git for Windows the hooks can't run, and Claude Code simply asks in the terminal as usual.
 
 ## Setup
 
@@ -54,6 +56,8 @@ Everything stays on your own network. The hooks send each session's events strai
   minute, then tries again by itself.
 - Changed the token on the bar (or its address)? In Claude Code run `/plugin configure vibebar@vibebar`, enter the
   new one, then start a new session.
+- Windows and nothing shows on the bar? Install Git for Windows (git-scm.com) and start a new session. If Git Bash
+  is somewhere Claude Code doesn't look, set `CLAUDE_CODE_GIT_BASH_PATH` in Claude Code's settings.
 - Turn it off for a while: `/plugin disable vibebar@vibebar`.
 
 ## License
