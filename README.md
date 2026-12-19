@@ -50,7 +50,14 @@ The same repository is also a Codex plugin, for Codex CLI and Codex in the ChatG
    ```
 
    (the address and token from VibeBar's Connect screen; the computer name is shown on each session's card).
-3. Start Codex and open `/hooks` once to review and trust VibeBar's hooks: Codex runs no plugin hook until you do.
+3. Start Codex and trust VibeBar's hooks: in the terminal open `/hooks`; in the Codex app choose **Review hooks** in the
+   message box or open **Settings > Hooks**. Codex runs no plugin hook until you do.
+
+After each VibeBar update, Codex asks you to trust the hooks again (it re-checks them whenever the plugin's script
+changes); until you do, Codex sessions don't show on the bar.
+
+VibeBar isn't in OpenAI's plugin directory: the directory doesn't accept plugins with lifecycle hooks yet, so you
+install it from GitHub with the two commands above. Codex on Windows is untested.
 
 With Codex you get the session cards and **Allow** / **Deny** for approval requests. Codex doesn't accept "Always"
 rules or "stop the turn" from a hook yet, so a hold-Deny is a plain Deny there.
