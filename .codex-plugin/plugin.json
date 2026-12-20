@@ -1,6 +1,6 @@
 {
   "name": "vibebar",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Shows your Codex sessions on the VibeBar app for the UltraBar X and lets you Allow or Deny approval requests from the bar.",
   "author": {
     "name": "Brian Adducci"

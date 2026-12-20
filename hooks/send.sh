@@ -43,6 +43,7 @@ out=$(printf '%s' "$input" | curl -s --connect-timeout 2 -m "$max" -X POST \
         -H "Content-Type: application/json" \
         -H "Authorization: Bearer $token" \
         -H "X-VibeBar-Computer: $computer" \
+        -H "X-VibeBar-Agent: ${agent:-claude}" \
         -w '\n%{http_code} %{time_connect}' \
         --data-binary @- "http://$host:7480/hook" 2>/dev/null)
 tail=${out##*
