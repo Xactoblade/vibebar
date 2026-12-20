@@ -96,4 +96,4 @@ Everything stays on your own network. The hooks send each session's events strai
 
 ## License
 
-MIT. Claude and Claude Code are trademarks of Anthropic. VibeBar is not made by or affiliated with Anthropic.
+MIT. Claude and Claude Code are trademarks of Anthropic, and Codex of OpenAI. VibeBar is not made by or affiliated with either.
