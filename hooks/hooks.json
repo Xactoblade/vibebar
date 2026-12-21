@@ -31,7 +31,8 @@
             "type": "command",
             "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/send.sh\" 5",
             "timeout": 10,
-            "async": true
+            "async": true,
+            "onFailure": "continue"
           }
         ]
       }
@@ -114,7 +115,8 @@
           {
             "type": "command",
             "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/send.sh\" 320",
-            "timeout": 330
+            "timeout": 330,
+            "onFailure": "continue"
           }
         ]
       }
